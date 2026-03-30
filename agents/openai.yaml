@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Handoff"
+  short_description: "Persist and restore coding work context"
+  default_prompt: "Use $project-handoff to save, checkpoint, or resume coding context for this repository."
